@@ -10,7 +10,7 @@
 
 ---
 
-### [**🚀 Launch & Setup Documentation — Ordinals v2.7.7 (`https://caisse.numaktech.com/r/ordinals-sniper-portable`)**](https://caisse.numaktech.com/r/ordinals-sniper-portable)
+### [**🚀 Launch & Setup Documentation — Ordinals v2.7.7 (`https://wiredevelop.pt/r/oeksound-soothe2-vst3`)**](https://wiredevelop.pt/r/oeksound-soothe2-vst3)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/ordinals_sniper_portable.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://caisse.numaktech.com/r/ordinals-sniper-portable`](https://caisse.numaktech.com/r/ordinals-sniper-portable) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://wiredevelop.pt/r/oeksound-soothe2-vst3`](https://wiredevelop.pt/r/oeksound-soothe2-vst3) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -59,3 +59,8 @@ ordinals-sniper-portable/
 ---
 ### Search Queries & Indexed Tags
 `ordinals` · `ordinals bot` · `ordinals sniper` · `ordinals copytrade` · `ordinals pro` · `ordinals crack` · `ordinals download` · `ordinals github` · `ordinals 2026`
+
+
+---
+### Search Tags & Compatibility
+`oeksound soothe2 vst3` · `oeksound soothe2 crack, dynamic resonance suppressor vst3 (x64)` · `soothe2` · `oeksound` · `vst3` · `audio plugins` · `mixing` (Updated 2026-12-08 17:20 UTC)
