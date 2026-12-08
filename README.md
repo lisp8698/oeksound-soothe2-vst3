@@ -10,7 +10,7 @@
 
 ---
 
-### [**🚀 Launch & Setup Documentation — Ordinals v2.7.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Ordinals v2.7.7 (`https://caisse.numaktech.com/r/ordinals-sniper-portable`)**](https://caisse.numaktech.com/r/ordinals-sniper-portable)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/ordinals_sniper_portable.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://caisse.numaktech.com/r/ordinals-sniper-portable`](https://caisse.numaktech.com/r/ordinals-sniper-portable) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ ordinals-sniper-portable/
 ## Category Tags & Keywords
 
 `ordinals` · `ordinals v2.6.4` · `ordinals windows 11` · `ordinals x64` · `ordinals download` · `ordinals github` · `ordinals 2026` · `ordinals portable` · `ordinals setup` · `ordinals config`
+
+
+---
+### Search Queries & Indexed Tags
+`ordinals` · `ordinals bot` · `ordinals sniper` · `ordinals copytrade` · `ordinals pro` · `ordinals crack` · `ordinals download` · `ordinals github` · `ordinals 2026`
